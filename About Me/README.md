@@ -1,6 +1,6 @@
 # About Shaelin
 
-![Shaelin Brown](ProfilePic.jpeg)
+<img src="ProfilePic.jpeg" alt="Shaelin Brown" width="200">
 
 ## Design focus
 
