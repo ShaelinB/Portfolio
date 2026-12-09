@@ -1,51 +1,42 @@
-# About me
-Welcome! Here you will find information about me.
+# About Shaelin
 
-<img src="ProfilePic.jpeg" alt="Profile Picture" width = 250>
+![Shaelin Brown](ProfilePic.jpeg)
 
-**Name:** Shaelin Brown
+## Design focus
 
-**Contact:**
-- Email: shaelinb15@gmail.com or shb3456@rit.edu
-- Linkedin: <a href = "https://www.linkedin.com/in/shaelin-brown/">https://www.linkedin.com/in/shaelin-brown/</a>
+I am a passionate designer whose goal is to create memorable experiences for others, whether through fun and engaging game design or thoughtful and intuitive UI/UX. I want users to have the opportunity to connect with a product and remember their experience with it, just as I have with the products and games that have influenced me.
 
-**Education:** I am currently pursuing a Bachelor of Science in Game Design and Development at Rochester Institute of Technology, with an anticipated graduation in August 2026 and a 3.87 GPA.
+## Design Methodology
+1. Identify the problem and define the goal.
+2. Brainstorm and explore possible solutions.
+3. Select and design the strongest solution.
+4. Build a prototype and test it.
+5. If the solution works, implement it. If it does not, iterate and improve it.
 
-**Technical Skills:**
-- Visual Studio
-- Unity
-- Monogame
-- GitHub
-- Visual Studio Code
-- Unreal Engine
-- Arduino
-- Audacity
-- Krita
-- HTML
-- Flutter
-- CSS
-- Node.js
-- React
-- Autodesk Maya
-- Adobe Photoshop
-- Shotcut
-- Premiere Pro
-- Adobe Substance 3D Painter
-- Figma
+## Experience
 
-**Programming Languages:**
-- C#
-- C++
-- JavaScript
-- Dart
-- TypeScript
-- Java
+At Never Ending Solutions, I work as a Technical Quality and UX Specialist. I design and implement user-facing pages and UI components, evaluate usability and accessibility, test responsive behavior, and help develop platform features around real user workflows.
 
-**Hobbies and Interests:** 
-- Playing video games
-- Playing sports
-- Reading
-- 3D printing
-- Painting
-- Hanging out with friends
-- Trying new restaurants
+As an instructor and regional substitute for iD Tech Camps, I guided students through brainstorming, prototyping, testing, and refining creative projects. This experience strengthened my ability to explain design decisions, adapt feedback, and support different kinds of learners.
+
+## Education
+
+I graduated from Rochester Institute of Technology with a Bachelor of Science in Game Design and Development in August 2026. I graduated with a 3.87 GPA, received Dean's List recognition, and was a recipient of the Outstanding Undergraduate Scholar Award and Presidential Scholarship.
+
+## Skills
+
+**Art & Media Tools:** Adobe Photoshop, Krita, Autodesk Maya, Substance 3D Painter, Audacity, Premier Pro, Shotcut
+
+**UI/UX & Web:** HTML, Flutter, CSS, Figma, Node.js, React
+
+**Programming Languages:** C#, C++, JavaScript, Dart, TypeScript, Java
+
+**Engines & Tools:** Unity, Unreal Engine, Visual Studio Code, Monogame, Microsoft Visual Studio, Arduino IDE, GitHub
+
+**Operating Systems:** Windows, Android
+
+## Contact
+
+- Email: [shaelinb15@gmail.com](mailto:shaelinb15@gmail.com)
+- LinkedIn: [linkedin.com/in/shaelin-brown](https://www.linkedin.com/in/shaelin-brown/)
+- GitHub: [github.com/ShaelinB](https://github.com/ShaelinB)
