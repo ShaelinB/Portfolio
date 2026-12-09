@@ -10,7 +10,7 @@
 
 Hell’s hottest new food truck just rolled into town, and the crowd is dying to get a taste. Players take turns playing cards and serving orders. The player with the most money at the end of the game is crowned “Employee of the Afterlife.”
 
-**Where to play:** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3476729302)
+**Where to play:** [Tabletop Simulator - Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3476729302)
 
 ---
 
