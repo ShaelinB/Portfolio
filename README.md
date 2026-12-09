@@ -1,11 +1,12 @@
-# Hello there!
+# Hello there! 
 
 Hi, I’m Shaelin. Welcome to my portfolio!
 
 Here's a sneak peek at what I've been working on.
 
 To learn more about me, take a look at the [About Me](About%20Me) section.
----
+
+
 
 ## Featured work
 
@@ -49,7 +50,6 @@ An Android arcade game where players photograph a target color to score points. 
 
 [Watch the project video](https://youtube.com/shorts/KSWXoz0LRQ0)
 
----
 
 ## Additional projects
 
