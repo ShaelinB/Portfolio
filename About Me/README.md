@@ -1,12 +1,14 @@
-# About Shaelin
+# About Shaelin Brown
 
 <img src="ProfilePic.jpeg" alt="Shaelin Brown" width="200">
 
-## Design focus
+## Design Approach
+
+**Philosopy**
 
 I am a passionate designer whose goal is to create memorable experiences for others, whether through fun and engaging game design or thoughtful and intuitive UI/UX. I want users to have the opportunity to connect with a product and remember their experience with it, just as I have with the products and games that have influenced me.
 
-## Design Methodology
+**Methodology**
 1. Identify the problem and define the goal.
 2. Brainstorm and explore possible solutions.
 3. Select and design the strongest solution.
