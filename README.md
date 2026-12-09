@@ -1,21 +1,12 @@
 # Hello there!
 
-# Shaelin Brown
-
 Hi, I’m Shaelin. Welcome to my portfolio!
-
-## Designer of Memorable Experiences
 
 Here's a sneak peek at what I've been working on.
 
 I am a passionate designer whose goal is to create memorable experiences for others. I design clear, engaging, and human-centered experiences shaped by research, feedback, and iteration. My work spans UI/UX, product design, game design, narrative design, research, and rapid prototyping.
 
 To learn more about me, take a look at the [About Me](About%20Me) section.
-
-I am interested in design roles where I can understand a problem, explore ideas, build prototypes, test with users, and refine the final experience.
-
-[LinkedIn](https://www.linkedin.com/in/shaelin-brown/) · [Email](mailto:shaelinb15@gmail.com)
-
 ---
 
 ## Featured work
@@ -72,13 +63,3 @@ An Android arcade game where players photograph a target color to score points. 
 - [Toy Takedown](Toy%20Takedown) — Unity combat game
 - [Johnny Rocket](Johnny%20Rocket) — MonoGame top-down shooter
 - [Arduino Projects](Arduino%20Projects) — Interactive hardware and creative coding projects
-
-## Design Methodology
-
-1. Identify the problem and define the goal.
-2. Brainstorm and explore possible solutions.
-3. Select and design the strongest solution.
-4. Build a prototype and test it.
-5. If the solution works, implement it. If it does not, iterate and improve it.
-
-For more about my background, tools, and education, visit [About Me](About%20Me).
