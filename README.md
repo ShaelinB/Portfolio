@@ -4,8 +4,6 @@ Hi, I’m Shaelin. Welcome to my portfolio!
 
 Here's a sneak peek at what I've been working on.
 
-I am a passionate designer whose goal is to create memorable experiences for others. I design clear, engaging, and human-centered experiences shaped by research, feedback, and iteration. My work spans UI/UX, product design, game design, narrative design, research, and rapid prototyping.
-
 To learn more about me, take a look at the [About Me](About%20Me) section.
 ---
 
