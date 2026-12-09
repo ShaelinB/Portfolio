@@ -1,6 +1,6 @@
 # 🎮 Hell Done
 
-<img src="Images and Videos/Hell Done Logo.png" alt="Hell Done Logo" width="250">
+<img src="Images/Hell Done Logo.png" alt="Hell Done Logo" width="250">
 
 **Created:** February 2025 - May 2025  
 **Skills Used:** Game Design & Development, Communication, Teamwork, Time Management  
@@ -42,6 +42,6 @@ As a team, we developed the rules and refined the balance through repeated playt
 
 ## Project Materials
 
-- [Images](Images%20and%20Videos)
+- [Images](Images)
 - [How to Play video](https://www.youtube.com/watch?v=j_bsYPOj_cc)
 - [Post-Mortem video](https://www.youtube.com/watch?v=-4HPnzwNdEc)
