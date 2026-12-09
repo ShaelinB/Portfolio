@@ -34,6 +34,14 @@ An investigation into whether players accept more quests when those quests match
 
 [Watch the project overview](https://youtu.be/_lXpU1tLUUw)
 
+### [Class-Specific Heuristics in A*](Class%20Specific%20Heuristics%20in%20AStar)
+
+**Player Research · Systems Design · AI Behavior**
+
+An investigation into whether class-specific A* heuristics increase strategic complexity in a turn-based game. I built two controlled versions of Quit Dreaming, conducted a blind playtest to reduce order bias, and analyzed how different pathfinding behaviors affected player strategy and perceived difficulty.
+
+[Watch the research video](https://www.youtube.com/watch?v=uzG55BKzncM)
+
 ### [Truthseeker](Truthseeker)
 
 **Narrative Design · Interactive Writing · Player Agency**
@@ -50,6 +58,13 @@ An Android arcade game where players photograph a target color to score points. 
 
 [Watch the project video](https://youtube.com/shorts/KSWXoz0LRQ0)
 
+### [EcoSnap](EcoSnap)
+
+**UI/UX · Systems Design · Research · Unity**
+
+A peaceful exploration game where players photograph wildlife, build a journal, and learn about the animals they discover. I designed and implemented the journal and UI systems, researched accurate animal information, created UI art assets, and contributed to animal behavior and audio systems.
+
+[Play EcoSnap](https://youbestbelieve.itch.io/ecosnapgfc)
 
 ## Additional projects
 
