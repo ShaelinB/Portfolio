@@ -1,268 +1,84 @@
 # Hello there!
 
-Hi, I’m Shaelin. Welcome to my portfolio! 
+# Shaelin Brown
 
-Here's a sneak peak at what I've been working on.
+Hi, I’m Shaelin. Welcome to my portfolio!
 
-To learn more about me take a look at the <a href="About Me">About Me</a> section.
+## Designer of Memorable Experiences
 
----
+Here's a sneak peek at what I've been working on.
 
-## 📋 <a href="Current Projects">Current Projects</a>
+I am a passionate designer whose goal is to create memorable experiences for others. I design clear, engaging, and human-centered experiences shaped by research, feedback, and iteration. My work spans UI/UX, product design, game design, narrative design, research, and rapid prototyping.
 
-Jigsaw Wizards - A 2D roguelike where players assemble puzzle pieces to form spells used to battle enemy wizards. Different piece combinations create unique spell effects, encouraging strategic deck-building and experimentation.
+To learn more about me, take a look at the [About Me](About%20Me) section.
 
-Where to play: <a href="https://youbestbelieve.itch.io/jigsaw-wizards-demo">https://youbestbelieve.itch.io/jigsaw-wizards-demo (most recent build)</a>
+I am interested in design roles where I can understand a problem, explore ideas, build prototypes, test with users, and refine the final experience.
 
----
-
-## 🎮 <a href="Truthseeker">Truthseeker</a>
-**Created:** Jan 2026 - May 2026
-
-**Top 3 Skills Used:** 
-- Twine
-- Creative Writing
-- Narrative Design
-
-**Genre:** Branching Narrative
-
-**Description:** Players take on the role of Jack, a time traveler uncovering the truth behind events they once believed were true.
-
-**Where to play:**  <a href="https://people.rit.edu/shb3456/390/Truthseeker.html">https://people.rit.edu/shb3456/390/Truthseeker.html</a>
+[LinkedIn](https://www.linkedin.com/in/shaelin-brown/) · [Email](mailto:shaelinb15@gmail.com)
 
 ---
 
-## 📄 <a href="Role Based Quests">Role Based Quests</a>
-**Created:** Jan 2026 - May 2026
+## Featured work
 
-**Top 3 Skills Used:** 
-- Visual Studio Code
-- Problem Solving
-- Scientific Method
+### [Jigsaw Wizards](Current%20Projects/Jigsaw%20Wizards)
 
-**Genre:** Research
+**Systems Design · UI/UX · Narrative Design · Playtesting**
 
-**Description:** By implementing and testing a solution in Minecraft Java Edition Version 1.21.11 using datapacks, this research will either support or not support the claim that players will accept quests more if quests are given out based on their playstyle rather than just randomness.
+A 2D roguelike where players connect puzzle pieces to form spells and battle enemy wizards. As a lead designer, I help shape the gameplay loop, design mechanics and UI mockups, create pixel-art assets, contribute to the narrative direction, and balance systems through playtesting.
 
-**Where to view:**  <a href="https://youtu.be/_lXpU1tLUUw">https://youtu.be/_lXpU1tLUUw</a>
+[Play the latest build](https://youbestbelieve.itch.io/jigsaw-wizards-demo) · [Read the design documentation](https://docs.google.com/document/d/1UuXoqZdFFWkQbNKGT5b5B-pSvq87jgyGGa2jwiS1qTA/edit?usp=sharing)
 
----
+### [Hell Done](Hell%20Done)
 
-## 📱 <a href="I Spy">I Spy</a>
-**Created:** March 2026 - May 2026
+**Game Design · Prototyping · Visual Design · Collaboration**
 
-**Top 3 Skills Used:** 
-- Dart
-- Flutter
-- Visual Studio Code
+A competitive cooking card game developed physically and digitally by a five-person team. I designed character-specific order cards, generic orders, ingredient cards, and mechanics that connected each Prince of Hell to a unique burger and player buff. We refined the rules and balance through repeated playtesting.
 
-**Genre:** Arcade Android Game
+[View the project on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3476729302)
 
-**Description:** I Spy is a game where players take pictures of a specified color and score points.
+### [Role-Based Quests in Minecraft](Role%20Based%20Quests)
 
-**Where to view:**  <a href="https://youtube.com/shorts/KSWXoz0LRQ0">https://youtube.com/shorts/KSWXoz0LRQ0</a>
+**Player Research · Systems Design · Playtesting**
 
----
+An investigation into whether players accept more quests when those quests match their playstyle. I implemented randomized and role-based quest systems in Minecraft, designed a playtest using the scientific method, and analyzed how role alignment affected quest acceptance.
 
-## 📄 <a href="Class Specific Heuristics in AStar">Research on Class Specific Heuristics in A*</a>
-**Created:** Aug 2025 - Dec 2025
+[Watch the project overview](https://youtu.be/_lXpU1tLUUw)
 
-**Top 3 Skills Used:** 
-- Unreal Engine 5
-- Blueprints
-- Scientific Method
+### [Truthseeker](Truthseeker)
 
-**Genre:** Research
+**Narrative Design · Interactive Writing · Player Agency**
 
-**Description:** By implementing and testing a solution in a custom game, Quit Dreaming, it will either prove or disprove the claim that by implementing class specific heuristics to A* it increases the strategic complexity by raising its overall difficulty.
+A branching time-travel narrative about truth, propaganda, and individual choice. As the sole writer and designer, I built the story structure and interactive paths, then used peer feedback to improve pacing, cohesion, and player agency.
 
-**Where to view:**  <a href="https://www.youtube.com/watch?v=uzG55BKzncM">https://www.youtube.com/watch?v=uzG55BKzncM</a>
+[Play Truthseeker](https://people.rit.edu/shb3456/390/Truthseeker.html)
+
+### [I Spy](I%20Spy)
+
+**UI/UX · Figma · Mobile Interaction Design**
+
+An Android arcade game where players photograph a target color to score points. I designed the interface in Figma before implementing it in Flutter, including camera interaction, color calculation, local leaderboard storage, and sound effects.
+
+[Watch the project video](https://youtube.com/shorts/KSWXoz0LRQ0)
 
 ---
 
-## 🎮 <a href="Quit Dreaming">Quit Dreaming</a>
-**Created:** Aug 2025 - Dec 2025
-
-**Top 3 Skills Used:** 
-- Unreal Engine 5
-- Blueprints
-- GitHub
-
-**Genre:** Turn Based Strategy Game
-
-**Description:** Quit Dreaming is a 3D turn based strategy game where your party has to traverse a surreal and increasingly unsettling dream while fighting enemies in order to wake up. Featuring 5 playable classes, this game provides an engaging strategic experience where players must think out each move in order to win.
-
-**Where to play:**  <a href="https://thefishtacos.itch.io/quitdreaming">https://thefishtacos.itch.io/quitdreaming</a>
-
----
-
-## ⚡<a href="Arduino Projects">Arduino Projects</a>
-**Created:** Aug 2025 - Dec 2025
-
-**Top 3 Skills Used:** 
-- Arduino
-- C++
-- Processing
-
-**Genre:** Arduino Implementations
-
-**Description:** A variety of projects including games and automated machines.
-
-**Where to view:**  <a href="https://github.com/ShaelinB/470">https://github.com/ShaelinB/470</a>
-
----
-
-## 🎮 <a href="Last Train Home">Last Train Home</a>
-**Created:** Nov 2025
-
-**Top 3 Skills Used:** 
-- Unity
-- C#
-- UI/UX
-
-**Genre:** Horror Voice Only Game
-
-**Description:** You're currently on the last train home, on your journey you encounter foes where screams or silence can save you.
-
-**Where to play:**  <a href="https://youbestbelieve.itch.io/last-train-home">https://youbestbelieve.itch.io/last-train-home</a>
-
----
-
-## 🎮 <a href="Hell Done">Hell Done</a>
-**Created:** Feb 2025 - May 2025
-
-**Top 3 Skills Used:** 
-- Game Design & Development
-- Communication
-- Teamwork
-
-**Genre:** Strategy-Based Competitive Cooking Card Game
-
-**Description:** Hell’s hottest new food truck just rolled into town and the crowd is dying to get a taste. Players will take turns playing cards and serving orders. The player with the most money at the end of the game will be crowned “Employee of the Afterlife”!
-
-**Where to play:**  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3476729302">https://steamcommunity.com/sharedfiles/filedetails/?id=3476729302</a>
-
----
-
-## 🎮 <a href="EcoSnap">EcoSnap</a>
-**Created:** Jan 2025 - Apr 2025
-
-**Top 3 Skills Used:** 
-- C#
-- Unity
-- Visual Studio
-
-**Genre:** Single-Player Exploration Game
-
-**Description:** Embark on a peaceful journey through the woods, where diverse wildlife awaits discovery. Use your camera to capture photos of animals, each shot adding to your personal journal. As you build your collection, unlock fascinating facts and learn more about the unique species that inhabit the land.
-
-**Where to play:**  <a href="https://youbestbelieve.itch.io/ecosnapgfc">https://youbestbelieve.itch.io/ecosnapgfc</a>
-
----
-
-
-## 🎨 <a href="Baker Bomber">Baker Bomber</a>
-**Created:** Feb 2025
-
-**Top 3 Skills Used:** 
-- Krita
-- Game Design
-- Creative Concept Design
-
-**Genre:** Game Concept for Clash of Clans
-
-**Description:** This isn’t your average Bomber — meet the Baker Bomber! When not preparing for its next battle, it’s in the kitchen perfecting its signature explosive desserts. Each pie is baked to perfection, topped with a cherry fuse, and ready to burst on impact. Deadly in the arena, delicious at the table. 
-
-**Where to view:**  <a href="https://make.supercell.com/en/creation/baker-bomber">https://make.supercell.com/en/creation/baker-bomber</a>
-
----
-
-## 🎮 <a href="Ship Shooter">Ship Shooter</a>
-**Created:** Nov 2024 - Dec 2024
-
-**Top 3 Skills Used:** 
-- JavaScript
-- Pixi.js
-- Visual Studio Code
-
-**Genre:** Action Arcade Pirate Ship Game
-
-**Description:** Ship Shooter challenges you to survive relentless waves of enemy pirate ships. Earn coins with each victory, then use them to upgrade your vessel and unlock powerful new abilities for the battles ahead.
-
-**Where to play:**  <a href="https://people.rit.edu/shb3456/235/project3/">https://people.rit.edu/shb3456/235/project3/</a>
-
----
-
-## 🎮 <a href="Toy Takedown">Toy Takedown</a>
-**Created:** Oct 2024
-
-**Top 3 Skills Used:** 
-- C#
-- Unity
-- Visual Studio
-
-**Genre:** Single Player Fighting Toy Game
-
-**Description:** A 2D fighting game where you play as Sami, a toy samurai, battling other mischievous toys in fast-paced, action-packed duels.
-
-**Where to play:**  <a href="https://shaelinb.itch.io/toy-takedown">https://shaelinb.itch.io/toy-takedown</a>
-
----
-
-## 🎮 <a href="Johnny Rocket">Johnny Rocket</a>
-**Created:** Jan 2024 - May 2024
-
-**Top 3 Skills Used:** 
-- C#
-- Monogame
-- Visual Studio
-
-**Genre:** Single Player Top-down Shooter
-
-**Description:** A 2D top-down shooter where you take control of Bonnie Misslefingers, a daring cyborg, as she fights her way through a dangerous robot lab in an attempt for freedom.
-
-**Where to play:**  <a href="https://shaelinb.itch.io/johnny-rocket">https://shaelinb.itch.io/johnny-rocket</a>
-
----
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## Additional projects
+
+- [Quit Dreaming](Quit%20Dreaming) — Turn-based strategy, grid systems, pathfinding, Unreal Engine 5
+- [EcoSnap](EcoSnap) — Exploration game, UI systems, journal design, animal behavior, Unity
+- [Last Train Home](Last%20Train%20Home) — Voice-only horror game, Unity, UI/UX
+- [Baker Bomber](Baker%20Bomber) — Character concept and game design
+- [Ship Shooter](Ship%20Shooter) — JavaScript and Pixi.js arcade game
+- [Toy Takedown](Toy%20Takedown) — Unity combat game
+- [Johnny Rocket](Johnny%20Rocket) — MonoGame top-down shooter
+- [Arduino Projects](Arduino%20Projects) — Interactive hardware and creative coding projects
+
+## Design Methodology
+
+1. Identify the problem and define the goal.
+2. Brainstorm and explore possible solutions.
+3. Select and design the strongest solution.
+4. Build a prototype and test it.
+5. If the solution works, implement it. If it does not, iterate and improve it.
+
+For more about my background, tools, and education, visit [About Me](About%20Me).
