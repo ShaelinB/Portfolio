@@ -4,7 +4,7 @@
 
 **Created:** February 2025 - May 2025  
 
-**Skills Used:** Game Design & Development, Communication, Teamwork, Time Management  
+**Skills Used:** Game Design, Communication, Teamwork, Rapid Prototyping, Time Management  
 
 **Genre:** Strategy-Based Competitive Cooking Card Game
 
