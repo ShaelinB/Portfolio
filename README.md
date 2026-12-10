@@ -57,7 +57,6 @@ A peaceful exploration game where players photograph wildlife, build a journal, 
 - [Quit Dreaming](Quit%20Dreaming) — Turn-based strategy, grid systems, pathfinding, Unreal Engine 5
 - [EcoSnap](EcoSnap) — Exploration game, UI systems, journal design, animal behavior, Unity
 - [Last Train Home](Last%20Train%20Home) — Voice-only horror game, Unity, UI/UX
-- [Baker Bomber](Baker%20Bomber) — Character concept and game design
 - [Ship Shooter](Ship%20Shooter) — JavaScript and Pixi.js arcade game
 - [Toy Takedown](Toy%20Takedown) — Unity combat game
 - [Johnny Rocket](Johnny%20Rocket) — MonoGame top-down shooter
