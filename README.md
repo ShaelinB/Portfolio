@@ -16,11 +16,15 @@ A 2D roguelike where players connect puzzle pieces to form spells and battle ene
 
 [Play the latest build](https://youbestbelieve.itch.io/jigsaw-wizards-demo) · [Read the design documentation](https://docs.google.com/document/d/1UuXoqZdFFWkQbNKGT5b5B-pSvq87jgyGGa2jwiS1qTA/edit?usp=sharing)
 
+---
+
 ### [Hell Done](Hell%20Done)
 
 A competitive cooking card game developed physically and digitally by a five-person team. I designed character-specific order cards, generic orders, ingredient cards, and mechanics that connected each Prince of Hell to a unique burger and player buff. We refined the rules and balance through repeated playtesting.
 
 [View the project on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3476729302)
+
+---
 
 ### [Role-Based Quests in Minecraft](Role%20Based%20Quests)
 
@@ -28,11 +32,15 @@ An investigation into whether players accept more quests when those quests match
 
 [Watch the research video](https://youtu.be/_lXpU1tLUUw)
 
+---
+
 ### [Class-Specific Heuristics in A*](Class%20Specific%20Heuristics%20in%20AStar)
 
 An investigation into whether class-specific A* heuristics increase strategic complexity in a turn-based game. I built two controlled versions of Quit Dreaming, conducted a blind playtest to reduce order bias, and analyzed how different pathfinding behaviors affected player strategy and perceived difficulty.
 
 [Watch the research video](https://www.youtube.com/watch?v=uzG55BKzncM)
+
+---
 
 ### [Truthseeker](Truthseeker)
 
@@ -40,17 +48,23 @@ A branching time-travel narrative about truth, propaganda, and individual choice
 
 [Play Truthseeker](https://people.rit.edu/shb3456/390/Truthseeker.html)
 
+---
+
 ### [I Spy](I%20Spy)
 
 An Android arcade game where players photograph a target color to score points. I designed the interface in Figma before implementing it in Flutter, including camera interaction, color calculation, local leaderboard storage, and sound effects.
 
 [Watch the project video](https://youtube.com/shorts/KSWXoz0LRQ0)
 
+---
+
 ### [EcoSnap](EcoSnap)
 
 A peaceful exploration game where players photograph wildlife, build a journal, and learn about the animals they discover. I designed and implemented the journal and UI systems, researched accurate animal information, created UI art assets, and contributed to animal behavior and audio systems.
 
 [Play EcoSnap](https://youbestbelieve.itch.io/ecosnapgfc)
+
+---
 
 ## Additional projects
 
